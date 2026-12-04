@@ -1,0 +1,10 @@
+{
+  "name": "Mein Finanzplaner",
+  "short_name": "Finanzplaner",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#172d43",
+  "lang": "de",
+  "icons": []
+}
